@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이번 주 점심 메뉴 후보</title>
+<style>
+  :root {
+    --ink: #1f2933;
+    --muted: #5b6670;
+    --line: #d8dde3;
+    --accent: #2f6f5e;
+    --soft: #f7f8fa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    background: var(--soft);
+    color: var(--ink);
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 32px;
+  }
+  h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+    letter-spacing: -0.01em;
+  }
+  p.sub {
+    margin: 0 0 24px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+  }
+  caption {
+    text-align: left;
+    padding: 0 0 12px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  thead th {
+    background: #eef2f0;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  tbody tr:last-child td {
+    border-bottom: none;
+  }
+  tbody tr:hover td {
+    background: #f2f6f4;
+  }
+  td.day {
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  td.date {
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  td.menu {
+    font-weight: 500;
+  }
+  footer {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>이번 주 점심 메뉴 후보</h1>
+  <p class="sub">2026년 12월 21일 월요일 ~ 12월 25일 금요일</p>
+  <table>
+    <caption>점심 메뉴 5가지, 요일별 한 가지씩</caption>
+    <thead>
+      <tr>
+        <th scope="col">요일</th>
+        <th scope="col">날짜</th>
+        <th scope="col">메뉴</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="day">월요일</td>
+        <td class="date">12월 21일</td>
+        <td class="menu">김치찌개 + 계란말이</td>
+      </tr>
+      <tr>
+        <td class="day">화요일</td>
+        <td class="date">12월 22일</td>
+        <td class="menu">제육볶음 + 공깃밥</td>
+      </tr>
+      <tr>
+        <td class="day">수요일</td>
+        <td class="date">12월 23일</td>
+        <td class="menu">우동 + 유부초밥</td>
+      </tr>
+      <tr>
+        <td class="day">목요일</td>
+        <td class="date">12월 24일</td>
+        <td class="menu">닭가슴살 샐러드 + 드레싱</td>
+      </tr>
+      <tr>
+        <td class="day">금요일</td>
+        <td class="date">12월 25일</td>
+        <td class="menu">카레라이스 + 단무지</td>
+      </tr>
+    </tbody>
+  </table>
+  <footer>모든 내용은 이 파일 하나에 들어 있으며, 외부 라이브러리나 인터넷 연결이 필요하지 않아요.</footer>
+</main>
+</body>
+</html>

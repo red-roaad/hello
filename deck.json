@@ -1,0 +1,82 @@
+{
+  "title": "이홍길 자기소개",
+  "request": "짧은 자기소개 발표용이야. 세로 구조 보다는 가로 구조가 좋고( 4:3 정도) 나에게 궁금한 거 있으면 물어보고 내용 추가하자. 업스테이지 CI에 맞게 색 맞추고 가로로 더 길게 만들어줘.",
+  "lang": "ko",
+  "theme": {
+    "stage_bg": "#F8FAFC",
+    "paper": "#FFFFFF",
+    "ink": "#0F172A",
+    "muted": "#475569",
+    "accent": "#5B52FF",
+    "font": "Noto Sans KR, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+  },
+  "slides": [
+    {
+      "layout": "title",
+      "eyebrow": "자기소개",
+      "title": "이홍길, 1분 안에 소개하기",
+      "subtitle": "의료공학 졸업 · 취업준비생 | 웹개발·PM 학습 | 교내 해커톤 수상"
+    },
+    {
+      "title": "공학 배경 위에 개발과 기획을 더했어요",
+      "eyebrow": "경험",
+      "columns": [
+        {
+          "heading": "배운 것",
+          "bullets": [
+            "의료공학 졸업",
+            "웹개발 과정 6개월",
+            "PM과정 6개월"
+          ]
+        },
+        {
+          "heading": "증명",
+          "bullets": [
+            "교내 해커톤 1회 최우수상"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "쉬지 않는 취미, 사진·오토바이·파워리프팅",
+      "eyebrow": "취미",
+      "columns": [
+        {
+          "heading": "사진",
+          "bullets": [
+            "빛과 순간을 담아요"
+          ]
+        },
+        {
+          "heading": "오토바이",
+          "bullets": [
+            "길 위에서 속도를 즐겨요"
+          ]
+        },
+        {
+          "heading": "파워리프팅",
+          "bullets": [
+            "몸으로 한계를 넘겨요"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "딸깍! 원서제출 앱 — 공고에서 경험까지",
+      "eyebrow": "아이디어",
+      "flow": [
+        {
+          "label": "채용공고(JD) 분석"
+        },
+        {
+          "label": "경험 매칭",
+          "highlight": true
+        },
+        {
+          "label": "원서 제출"
+        }
+      ],
+      "source": "구상 중인 아이디어"
+    }
+  ]
+}
